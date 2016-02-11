@@ -1,6 +1,5 @@
 ### Synopsis
-HttFluent is small library based on [HttpClient](https://msdn.microsoft.com/en-us/library/system.net.http.httpclient(v=vs.118).aspx) class and simplifying performing HTTP queries in a declarative style (like Linq).
-The purpose of this project to make easier the execution of HTTP requests.
+HttFluent is small library based on [HttpClient](https://msdn.microsoft.com/en-us/library/system.net.http.httpclient(v=vs.118).aspx) class. It allows to make HTTP queries in declarative style (like Linq). The purpose of this project is to make the execution of HTTP requests easier.
 
 ### Quick Examples
 
