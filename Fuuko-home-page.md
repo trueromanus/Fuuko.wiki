@@ -1,14 +1,14 @@
 ### Synopsis
-HttFluent is small library based on [HttpClient](https://msdn.microsoft.com/en-us/library/system.net.http.httpclient(v=vs.118).aspx) class. It allows to make HTTP queries in declarative style (like Linq). The purpose of this project is to make the execution of HTTP requests easier.
+Fuuko is small library based on [HttpClient](https://msdn.microsoft.com/en-us/library/system.net.http.httpclient(v=vs.118).aspx) class. It allows to make HTTP queries in declarative style (like Linq). The purpose of this project is to make the execution of HTTP requests easier.
 
 ### Quick Examples
 
 Get google search page
 
 ```
-//Create instance HttFluentRequest and pass into first parameter NetHttpBroker.
+//Create instance HttpFluentRequest and pass into first parameter NetHttpBroker.
 
-var response = new HttFluentRequest ( new NetHttpBroker () )
+var response = new HttpFluentRequest ( new NetHttpBroker () )
 	.Url ( "https://www.google.ru/webhp" ) //define full url
 	.Method ( RequestMethod.Get ) // define HTTP method
 	.Parameter ( "q" , "cats" ) // define parameter q=cats
