@@ -45,6 +45,28 @@ httpFluentRequest.Parameter("page", 1); // define parameter
 httpFluentRequest.ClearParameters(); // clear all parameters
 ```
 
+## Delete the specific parameter or few parameters
+
+In order to delete specific parameter you can use method **RemoveParameter()**
+
+```csharp
+var httpFluentRequest = new HttpFluentRequest(...);
+httpFluentRequest.Parameter("page", 1); // define parameter
+
+httpFluentRequest.RemoveParameters("page"); // remove parameter with name "page"
+```
+For delete multiple parameters use method **RemoveParameters()**
+
+```csharp
+var httpFluentRequest = new HttpFluentRequest(...);
+//define parameters
+httpFluentRequest.Parameter("page", 1);
+httpFluentRequest.Parameter("count", 100);
+httpFluentRequest.Parameter("title", "name");
+
+httpFluentRequest.RemoveParameters(new []{ "page", "count" }); // remove parameters with names "page" and "count"
+```
+
 ## Define dynamic parameters
 
 You can define parameter dynamically in the order in which you prefer.
