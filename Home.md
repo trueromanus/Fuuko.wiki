@@ -5,7 +5,7 @@ Fuuko is small library based on [HttpClient](https://msdn.microsoft.com/en-us/li
 
 1. [Parameters](https://github.com/trueromanus/Fuuko/wiki/Parameters) - Description of how to define and change parameters.
 2. Cookie - Use cookies in queries
-3. Url - This parameter can be static or dynamic from a query to a query, depending on the need.
+3. [Url](https://github.com/trueromanus/Fuuko/wiki/Url) - This parameter can be static or dynamic from a query to a query, depending on the need.
 4. Headers - Description how to add headers to query
 5. Fluent execution - This api allows you to configure queries in various ways
 
